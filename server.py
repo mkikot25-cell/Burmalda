@@ -1,5 +1,5 @@
 async def main():
-    port = int(os.environ.get("PORT", 7860))
+    port = int(os.environ.get("PORT", 8080))
     print(f"BlockTube Server running on 0.0.0.0:{port}")
     async with websockets.serve(
         handler,
